@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-Im a 15 year old, male wanting to be a woman but my parents cant know so im a feminine appearing male only at night when they're asleep. But call me Izzy when talking to me.<br>(Im safe and ok with the people around me, but my parents havent been exposed to transgender very much so im more waiting until im 18 so I can start then when I move out)<br><br>Current Expertises<br>- Air65 FPV Pilot (beginner)<br>- AP Cybersecurity Student<br>- AI Software Coder<br>- Hobbyist Vulnerability Researcher
+Im a 15 year old, male wanting transition for the preference of the social perception of appearing feminine but my parents cant know so im a feminine appearing male only at night when they're asleep. But call me Izzy when talking to me please <3.<br>(Im safe and ok with the people around me, but my parents havent been exposed to transgender very much so im more waiting until im 18 so I can start then when I move out)<br><br>Current Expertise's<br>- Air65 FPV Pilot (beginner)<br>- AP Cybersecurity Student<br>- AI Software Coder<br>- Hobbyist Vulnerability Researcher
 
 
 # 💻 Tech Stack:
